@@ -1,46 +1,25 @@
-# Getting Started with Create React App
+# IgrDataGrid コードで行を選択する。
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+IgrDataGrid で、コードから行を選択するサンプルです。
+`IgrDataGrid` の `selectedItems` コレクションに、選択したい行のデータを追加すると、その行が選択されます。このサンプルでは、ボタンを押すたびに、次の行を選択します。
 
-## Available Scripts
+詳しい解説は、KB 記事「[IgrDataGrid コードで行を選択する。](https://kb.jp.infragistics.com/?p=6506)」を参照してください。
 
-In the project directory, you can run:
+## ポイント
 
-### `npm start`
+- [src/MyGrid.tsx](src/MyGrid.tsx): ボタンのクリックで、`selectedItems.clear()` のあと `selectedItems.add()` でデータを追加して、1 行だけ選択しています。
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
+## 実行方法
 
-The page will reload if you make edits.\
-You will also see any lint errors in the console.
+Node.js と npm が必要です。以下のコマンドで実行できます。
 
-### `npm test`
+```powershell
+npm install
+npm start
+```
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+このサンプルは、作成時点の版 (IgrDataGrid) のまま保存してあります。
 
-### `npm run build`
+## ライセンス
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
-
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
-
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
-
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can’t go back!**
-
-If you aren’t satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you’re on your own.
-
-You don’t have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn’t feel obligated to use this feature. However we understand that this tool wouldn’t be useful if you couldn’t customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
+このリポジトリは Unlicense で公開されています。詳細は [LICENSE](LICENSE) を参照してください。
